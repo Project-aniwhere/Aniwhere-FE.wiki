@@ -32,5 +32,43 @@ const Component = () => {
 
 둘의 차이를 보면 실행시점에 차이가 있습니다.
 
+# 그러면 Next.js와 조합한다면?
+위에 있는 함수를 다시 실행해보도록 한다면? 둘다 0으로 보였다가 10으로 바뀌는 모습을 볼 수 있습니다.
+
+## 왜 그럴까?
+Next.js의 동작원리를 생각하면 이해 할 수 있습니다.
+
+Next.js는 Client Component, Server Component로 나뉩니다. 
+Client Component, Server Component 의 공통점은 둘 다 서버에서 렌더링을 해 줍니다.
+차이점은 Client Component는 클라이언트에서 Hydration 과정을 한번 더 거칩니다.
+그리고 Server Component는 브라우저 기반 컨텐츠(window, document)나 리액트 훅을 사용할 수 없습니다.
+
+그러면 위의 컴포넌트는 Client Component라는 것을 알 수 있습니다. 리액트 훅을 사용했으니까요.
+이때 위에서 말씀드렸다시피 Client Component 또한, 서버에서 1차적으로 기본값 (여기서는 useState(0) 이므로 0)을 사용해 html을 만들어서 클라이언트에 전달합니다.
+이를 클라이언트가 받고, 클라이언트에서 실행할 useEffect,useLayoutEffect를 실행하게 되는데 이미 서버에서 초기값을 기반으로 렌더링 해 뒀기 때문에 사용자의 입장에서는 둘 다 깜빡이는 것으로 보입니다. 
+
+결론으로는 둘은 상극입니다. 필요하다면 
+```
+function Parent() {
+  const [showChild, setShowChild] = useState(false);
+  
+  useEffect(() => {
+    setShowChild(true);
+  }, []);
+  
+  if (!showChild) {
+    return null;
+  }
+
+  return <Child {...props} />;
+}
+
+function Child(props) {
+  useLayoutEffect(() => {
+    // This is where your layout effect logic can be
+  });
+}
+```
+이런식으로 렌더링을 hydration이 다 될 때까지 지연시키는 방법이 있습니다. 
 
 
