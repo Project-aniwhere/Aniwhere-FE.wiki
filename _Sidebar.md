@@ -3,3 +3,4 @@
 - [zustand를 버렸다!](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EC%99%9C-zustand%EB%A5%BC-%EB%B2%84%EB%A0%B8%EB%8A%94%EA%B0%80%3F)
 
 ## 캐러샐을 만들어보자
+- [캐러셀의 초기값 넣기](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%BA%90%EB%9F%AC%EC%83%90%EC%9D%98-%EC%B4%88%EA%B8%B0%EA%B0%92%EC%9D%84-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4)
