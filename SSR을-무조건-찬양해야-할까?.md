@@ -27,3 +27,5 @@ SSR의 경우
 SSG의 경우
 
 속도가 어마어마하게 느려졌습니다. 모든 페이지가 SSR인 경우입니다 전반적으로 4배 정도 느려지는 경향이 있습니다.
+
+[개발로만 해결하는 것이 답은 아니다](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EA%B0%9C%EB%B0%9C%EB%A1%9C%EB%A7%8C-%ED%95%B4%EA%B2%B0%ED%95%98%EB%8A%94%EA%B2%8C-%EB%8A%A5%EC%82%AC%EB%8A%94-%EC%95%84%EB%8B%88%EB%8B%A4)
