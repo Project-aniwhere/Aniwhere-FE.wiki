@@ -1,6 +1,6 @@
 [캐러샐의 초기값을 설정하기 위해](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%BA%90%EB%9F%AC%EC%83%90%EC%9D%98-%EC%B4%88%EA%B8%B0%EA%B0%92%EC%9D%84-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4)에서 이어집니다.
 # 어쩌다보니 모든 컴포넌트가 SSR이 되어버렸다!
-저번에 jotai의 useHydrateAtoms을 통해 서버의 값을 초기 상태값으로 지정해주었습니다.
+저번에 jotai의 useHydrateAtoms을 통해 서버에서 얻은 기기타입을 jotai의 초기 상태값으로 지정해주었습니다.
 그런데 예상치 못한 문제가 발생했습니다.  
 ![image](https://github.com/user-attachments/assets/f5ef4073-55ba-48d1-911f-b2799cfd7c9c)  
 빌드하고 보니까 모든 컴포넌트가 SSR으로 변해있었습니다!  
