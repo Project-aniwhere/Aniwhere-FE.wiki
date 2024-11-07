@@ -4,7 +4,7 @@
 
 ## 최적화를 시도해보자
 - [폰트 최적화](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%ED%8F%B0%ED%8A%B8%EB%8A%94-%EB%AC%B4%EA%B2%81%EB%8B%A4)
-
+- [이미지 최적화](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A5%BC-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%B4%EB%B3%B4%EC%9E%90)
 
 ## 캐러샐을 만들어보자 (위에서부터 순서대로 읽어주시면 좋아요!)
 - [캐러셀의 초기값 넣기](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%BA%90%EB%9F%AC%EC%83%90%EC%9D%98-%EC%B4%88%EA%B8%B0%EA%B0%92%EC%9D%84-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4)
