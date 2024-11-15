@@ -1,6 +1,7 @@
 ## 기술적 경험
 - [useLayout과 next.js](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/useLayoutEffect%EC%99%80-Next.js%EC%9D%98-%EC%A1%B0%ED%95%A9)
 - [zustand를 버렸다!](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EC%99%9C-zustand%EB%A5%BC-%EB%B2%84%EB%A0%B8%EB%8A%94%EA%B0%80%3F)
+- [JWT는 관리 방식 선택](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/JWT%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%B2%98%EB%A6%AC%ED%95%98%EB%8A%94%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
 
 ## 최적화를 시도해보자
 - [폰트 최적화](https://github.com/Project-aniwhere/Aniwhere-FE/wiki/%ED%8F%B0%ED%8A%B8%EB%8A%94-%EB%AC%B4%EA%B2%81%EB%8B%A4)
